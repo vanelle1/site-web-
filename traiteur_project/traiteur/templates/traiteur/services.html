@@ -1,0 +1,175 @@
+
+ 
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traiteur - Accueil</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    
+</head>
+<body>
+
+<!-- Navbar -->
+<!-- Header -->
+ 
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-lg">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand text-warning fw-bold" href="{% url 'home' %}">
+                <i> <img src="{% static 'images/14.png '%}" style="width: 100px; height: 100px;"alt="Service 3"></i> Traiteur service
+            </a>
+
+            <!-- Bouton pour mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Liens de navigation -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="{% url 'home' %}">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="{% url 'services' %}">Nos Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="{% url 'galerie' %}">Galerie</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="{% url 'contact' %}">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- Bouton de connexion -->
+                {% comment %} <a href="{% url 'login' %}" class="btn btn-warning ms-3">Se connecter</a> {% endcomment %}
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+
+
+<div class="container my-5">
+    <h1 class="text-center mb-5">Nos Services</h1>
+
+    <div class="row">
+        <!-- Service 1 -->
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-lg border-light rounded">
+                  
+                 <img src="{% static 'images/2.jpg' %}"class="card-img-top" alt="Service 3">
+                <div class="card-body">
+                    <h5 class="card-title text-center">Service Traiteur</h5>
+                    <p class="card-text">Nous vous proposons une gamme variée de services de traiteur pour vos événements spéciaux : mariage, anniversaires, séminaires, etc. Notre équipe prépare des plats délicieux adaptés à vos besoins.</p>
+                    <a href="{% url 'test' %}" class="btn btn-primary d-block text-center">En savoir plus</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-lg border-light rounded">
+                <img src="{% static 'images/1.jpeg '%}"class="card-img-top" alt="Service 3">
+                <div class="card-body">
+                    <h5 class="card-title text-center">Location de Matériel</h5>
+                    <p class="card-text">Nous mettons à votre disposition une large gamme de matériel pour vos événements : chaises, tables, tentes, chapiteaux, et plus encore. Tout ce dont vous avez besoin pour un événement réussi.</p>
+                    <a href="{% url 'capture' %}" class="btn btn-primary d-block text-center">En savoir plus</a>
+                </div>
+            </div>
+        </div>
+        
+
+        <!-- Service 3 -->
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-lg border-light rounded">
+                 <img src="{% static 'images/3.avif '%}"class="card-img-top" alt="Service 3"> 
+                <div class="card-body">
+                    <h5 class="card-title text-center">Services Personnalisés</h5>
+                    <p class="card-text">Nous créons des expériences sur mesure pour vos événements. Dites-nous ce que vous avez en tête, et nous travaillerons avec vous pour le rendre parfait.</p>
+                    <a href="#" class="btn btn-primary d-block text-center">En savoir plus</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section de témoignages clients -->
+    <div class="my-5 text-center">
+        <h2>Témoignages de nos clients</h2>
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="testimonial p-4 shadow-lg border-light rounded">
+                    <p>"Le service traiteur était incroyable ! Les invités étaient ravis de la nourriture, et tout a été servi à temps." - Client 1</p>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="testimonial p-4 shadow-lg border-light rounded">
+                    <p>"La location de matériel a été parfaite. Tout le matériel était en excellent état et facile à installer. Très satisfait !" - Client 2</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Call to Action -->
+    <div class="text-center my-5">
+        <h3>Prêt à organiser votre événement ?</h3>
+        <p>Contactez-nous pour discuter de vos besoins et obtenir un devis personnalisé.</p>
+        <a href="/contact" class="btn btn-success btn-lg">Nous contacter</a> <a href="/reservation" class="btn btn-success btn-lg">Reservation</a>
+    </div>
+</div>
+<!-- Footer -->
+<footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container text-center text-md-start">
+        <div class="row">
+            <!-- Logo et Description -->
+            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Traiteur Service</h5>
+                <p>
+                    Votre expert en service traiteur et location de matériel pour vos événements. Qualité, saveur et professionnalisme au rendez-vous !
+                </p>
+            </div>
+
+            <!-- Liens Rapides -->
+            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Liens rapides</h5>
+                <p><a href="{% url 'home' %}" class="text-white" style="text-decoration: none;">Accueil</a></p>
+                <p><a href="{% url 'services' %}" class="text-white" style="text-decoration: none;">Nos Services</a></p>
+                <p><a href="{% url 'galerie' %}" class="text-white" style="text-decoration: none;">Galerie</a></p>
+                <p><a href="{% url 'contact' %}" class="text-white" style="text-decoration: none;">Contact</a></p>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Contact</h5>
+                <p><i class="bi bi-house-door-fill text-warning"></i> Dschang,Douala, Cameroun</p>
+                <p><i class="bi bi-envelope-fill text-warning"></i> contact@traiteur.com</p>
+                <p><i class="bi bi-telephone-fill text-warning"></i> <a href="tel:+237699563356" class="text-white">699 563 356</a></p>
+                <p><i class="bi bi-telephone-fill text-warning"></i> <a href="tel:+237696871170" class="text-white">696 871 170</a></p>
+            </div>
+
+            <!-- Réseaux Sociaux -->
+            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3 text-center">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Suivez-nous</h5>
+                <a href="https://facebook.com" class="btn btn-outline-light btn-floating m-1"><i class="bi bi-facebook"></i></a>
+                <a href="https://instagram.com" class="btn btn-outline-light btn-floating m-1"><i class="bi bi-instagram"></i></a>
+                <a href="https://twitter.com" class="btn btn-outline-light btn-floating m-1"><i class="bi bi-twitter"></i></a>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <hr class="my-4">
+        <div class="text-center">
+            <p class="mb-0">© 2025 Traiteur Premium - Tous droits réservés</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">

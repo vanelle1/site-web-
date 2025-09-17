@@ -1,0 +1,162 @@
+
+{% load static %} 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Nos Services Traiteur</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-lg">
+        <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand text-warning fw-bold" href="{% url 'home' %}">
+                <i> <img src="{% static 'images/14.png '%}" style="width: 100px; height: 100px;"alt="Service 3"></i> Traiteur service
+            </a>
+
+            <!-- Bouton pour mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Liens de navigation -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="{% url 'home' %}">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="{% url 'services' %}">Nos Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="{% url 'galerie' %}">Galerie</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="{% url 'contact' %}">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- Bouton de connexion -->
+                {% comment %} <a href="{% url 'login' %}" class="btn btn-warning ms-3">Se connecter</a> {% endcomment %}
+            </div>
+        </div>
+    </nav>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color:rgb(3, 53, 53);
+            padding-top: 25px;
+        }
+        .hero {
+           
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+        .section {
+            padding: 50px 0;
+        }
+        .card img {
+            height: 50px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <h1 class="display-4">Service Traiteur Professionnel</h1>
+    <p class="lead">Mariages , Anniversaires , Séminaires , Réceptions, funerailles </p>
+</div>
+
+<div class="container section">
+    <h2 class="text-center mb-5">Ce que nous offrons</h2>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="card shadow-sm">
+                <img src="{% static 'images/6.jpeg' %}" style="width: 50%; height: 50%;" alt="Image 3">
+                <div class="card-body">
+                    <h5 class="card-title">Plats traditionnels et  modernes</h5>
+                    <p class="card-text">Nous cuisinons des plats savoureux qui allient tradition et modernité pour ravir vos invités.</p>
+                    
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card shadow-sm">
+                <img src="{% static 'images/6.jpeg' %}" style="width: 50%; height: 50%;" alt="Image 3">
+                <div class="card-body">
+                    <h5 class="card-title">Une équipe dynamique</h5>
+                    <p class="card-text">Nos cuisiniers, serveurs et coordinateurs travaillent avec passion pour vous offrir un service de qualité.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card shadow-sm">
+                <img src="{% static 'images/6.jpeg' %}" style="width: 50%; height: 50%;" alt="Image 3">
+                <div class="card-body">
+                    <h5 class="card-title">Décoration et présentation</h5>
+                    <p class="card-text">Nous assurons une présentation élégante et une décoration soignée selon votre thème.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<a href="/services/" class="btn btn-secondary mt-3">Nos services</a>
+<div class="bg-light p-5 text-center">
+    <h4>Contactez-nous dès aujourd'hui pour un devis personnalisé</h4>
+    <p>Téléphone : <strong>699 56 33 56</strong> / <strong>696 87 11 70</strong></p>
+    <a href="/contact/" class="btn btn-secondary mt-3">Nous contacter</a>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container text-center text-md-start">
+        <div class="row">
+            <!-- Logo et Description -->
+            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Traiteur Service</h5>
+                <p>
+                    Votre expert en service traiteur et location de matériel pour vos événements. Qualité, saveur et professionnalisme au rendez-vous !
+                </p>
+            </div>
+
+            <!-- Liens Rapides -->
+            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Liens rapides</h5>
+                <p><a href="{% url 'home' %}" class="text-white" style="text-decoration: none;">Accueil</a></p>
+                <p><a href="{% url 'services' %}" class="text-white" style="text-decoration: none;">Nos Services</a></p>
+                <p><a href="{% url 'galerie' %}" class="text-white" style="text-decoration: none;">Galerie</a></p>
+                <p><a href="{% url 'contact' %}" class="text-white" style="text-decoration: none;">Contact</a></p>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Contact</h5>
+                <p><i class="bi bi-house-door-fill text-warning"></i> Dschang,Douala, Cameroun</p>
+                <p><i class="bi bi-envelope-fill text-warning"></i> contact@traiteur.com</p>
+                <p><i class="bi bi-telephone-fill text-warning"></i> <a href="tel:+237699563356" class="text-white">699 563 356</a></p>
+                <p><i class="bi bi-telephone-fill text-warning"></i> <a href="tel:+237696871170" class="text-white">696 871 170</a></p>
+            </div>
+
+            <!-- Réseaux Sociaux -->
+            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3 text-center">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Suivez-nous</h5>
+                <a href="https://facebook.com" class="btn btn-outline-light btn-floating m-1"><i class="bi bi-facebook"></i></a>
+                <a href="https://instagram.com" class="btn btn-outline-light btn-floating m-1"><i class="bi bi-instagram"></i></a>
+                <a href="https://twitter.com" class="btn btn-outline-light btn-floating m-1"><i class="bi bi-twitter"></i></a>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <hr class="my-4">
+        <div class="text-center">
+            <p class="mb-0">© 2025 Traiteur Premium - Tous droits réservés</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
